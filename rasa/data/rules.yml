@@ -1,0 +1,44 @@
+version: '3.1'
+rules:
+- rule: run get_active_agents
+  steps:
+  - intent: get_active_agents
+  - action: action_call_dynamic_endpoint
+- rule: run get_inactive_agents
+  steps:
+  - intent: get_inactive_agents
+  - action: action_call_dynamic_endpoint
+- rule: run buildings
+  steps:
+  - intent: get_buildings
+  - action: action_call_dynamic_endpoint
+- rule: run get_groups
+  steps:
+  - intent: get_groups
+  - action: action_call_dynamic_endpoint
+- rule: run get_active_patrols
+  steps:
+  - intent: get_active_patrols
+  - action: action_call_dynamic_endpoint
+- rule: run get_canceled_patrols
+  steps:
+  - intent: get_canceled_patrols
+  - action: action_call_dynamic_endpoint
+- rule: run get_products
+  steps:
+  - intent: get_products
+  - action: action_call_dynamic_endpoint
+- rule: run get_products_test
+  steps:
+  - intent: get_products_test
+  - action: action_call_dynamic_endpoint
+- rule: run get_product
+  steps:
+  - intent: get_product
+  - action: action_call_dynamic_endpoint
+- rule: run get_agent_info
+  steps:
+  - intent: get_agent_info
+  - action: action_call_dynamic_endpoint
+
+

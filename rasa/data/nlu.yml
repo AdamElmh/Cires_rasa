@@ -1,0 +1,114 @@
+version: '3.1'
+
+nlu:
+# --- Agent Intents ---
+- intent: get_active_agents
+  examples: |
+    - show me the active agents
+    - give me a list of active agents
+    - who are the available agents
+    - list active agents
+    - agents currently on duty
+
+- intent: get_inactive_agents
+  examples: |
+    - show me inactive agents
+    - list off duty agents
+    - who are the inactive agents
+    - agents currently off shift
+
+- intent: get_agent_info
+  examples: |
+    - show info for [Ahmed El Mansouri](agent)
+    - get details for [Fatima](agent)
+    - info about [agent 245](agent)
+    - give me agent [Ahmed](agent)
+    - show agent [urn:agent:1234](agent)
+    - affiche les infos de [Ahmed](agent)
+    - show me info on [Hamza ezz](agent)
+    - show me details [Jon Doe](agent)
+
+# --- Building Intents ---
+- intent: get_buildings
+  examples: |
+    - show me buildings
+    - list buildings
+    - what are the buildings
+    - produce a list of buildings
+    - display all sites
+
+- intent: get_building_info
+  examples: |
+    - show info for [CIRES HQ](building)
+    - details for [Tangier Port](building)
+    - info about [Building A](building)
+    - building [urn:building:AB-001](building)
+    - donne les infos du site [CIRES HQ](building)
+
+# --- Group Intents ---
+- intent: get_groups
+  examples: |
+    - what are the groups
+    - tell me all the groups
+    - show me the different groups
+    - list groups
+
+- intent: get_group_info
+  examples: |
+    - show info for [Night Shift Alpha](group)
+    - details for [Logistics](group)
+    - info about [Bravo Team](group)
+    - group [urn:group:bravo](group)
+
+# --- Patrol Intents ---
+- intent: get_active_patrols
+  examples: |
+    - what are the current patrols
+    - show me the active patrols
+    - what patrols are active
+    - list current patrols
+
+- intent: get_canceled_patrols
+  examples: |
+    - canceled patrols
+    - disabled patrols
+    - show me canceled patrols
+    - what patrols are canceled
+
+- intent: get_patrol_info
+  examples: |
+    - show info for patrol [Patrol 12](patrol)
+    - details for this patrol [Night Patrol 3](patrol)
+    - info about patrol [patrol #7](patrol)
+    - patrol [urn:patrol:0007](patrol)
+
+# --- Product Intents ---
+- intent: get_product
+  examples: |
+    - show me products
+    - products
+    - list of products
+    - display products
+
+- intent: get_product_info
+  examples: |
+    - show info for product [Badge Model X](product)
+    - details for [Handheld Radio Z](product)
+    - info about [Device-123](product)
+    - product [urn:product:radio-z](product)
+
+# --- Lookup Tables (for entity extraction) ---
+- lookup: agent
+  examples: data/lookups/agents.txt
+
+- lookup: building
+  examples: data/lookups/buildings.txt
+
+- lookup: patrol
+  examples: data/lookups/patrols.txt
+
+- lookup: product
+  examples: data/lookups/products.txt
+
+- lookup: group
+  examples: data/lookups/groups.txt

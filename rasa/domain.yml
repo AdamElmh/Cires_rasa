@@ -1,0 +1,75 @@
+version: '3.1'
+intents:
+- get_active_agents
+- get_inactive_agents
+- get_buildings
+- get_groups
+- get_active_patrols
+- get_canceled_patrols
+- get_products
+- get_products_test
+- get_product
+- get_agent_info
+- get_building_info
+- get_patrol_info
+- get_product_info
+- get_group_info
+entities:
+- agent
+- agent_urn
+- building
+- building_urn
+- patrol
+- patrol_urn
+- product
+- product_urn
+- group
+- group_urn
+slots:
+  agent:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: agent
+  agent_urn:
+    type: text
+    mappings:
+    - type: custom
+  building:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: building
+  building_urn:
+    type: text
+    mappings:
+    - type: custom
+  patrol:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: patrol
+  patrol_urn:
+    type: text
+    mappings:
+    - type: custom
+  product:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: product
+  product_urn:
+    type: text
+    mappings:
+    - type: custom
+  group:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: group
+  group_urn:
+    type: text
+    mappings:
+    - type: custom
+actions:
+- action_call_dynamic_endpoint
